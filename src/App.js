@@ -1,0 +1,49 @@
+import React, { Component } from 'react';
+import { BrowserRouter as Router, Switch, Route, Link } from "react-router-dom";
+import './App.css';
+import Resource from "./components/Resource";
+
+class App extends Component {
+    render() {
+        return (
+            <React.Fragment>
+                <Router>
+                    <header className="App-header">
+                        <nav>
+                            <ul>
+                                <li><Link to="/people">People</Link></li>
+                                <li><Link to="/planets">Planets</Link></li>
+                                <li><Link to="/films">Films</Link></li>
+                                <li><Link to="/species">Species</Link></li>
+                                <li><Link to="/starships">Starships</Link></li>
+                                <li><Link to="/vehicles">Vehicles</Link></li>
+                            </ul>
+                        </nav>
+                    </header>
+                    <Switch>
+                        <Route path="/people" render={props => (
+                            <Resource {...props} url="people" />
+                        )} />
+                        <Route path="/planets" render={props => (
+                            <Resource {...props} url="planets" />
+                        )} />
+                        <Route path="/films" render={props => (
+                            <Resource {...props} url="films" />
+                        )} />
+                        <Route path="/species" render={props => (
+                            <Resource {...props} url="species" />
+                        )} />
+                        <Route path="/starships" render={props => (
+                            <Resource {...props} url="starships" />
+                        )} />
+                        <Route path="/vehicles" render={props => (
+                            <Resource {...props} url="vehicles" />
+                        )} />
+                    </Switch>
+                </Router>
+            </React.Fragment>
+        );
+    }
+}
+
+export default App;

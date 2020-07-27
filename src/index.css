@@ -1,0 +1,19 @@
+body {
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+		'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+		sans-serif;
+    color: white !important;
+    background: #0f0;
+}
+ul {
+    padding: 0;
+    margin: 0 !important;
+    background: #0f0;
+}
+li {
+    list-style-type: none;
+    margin: 10px;
+}
+a {
+    text-decoration: none;
+}
